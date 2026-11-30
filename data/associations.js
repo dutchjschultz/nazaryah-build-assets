@@ -1,4 +1,6 @@
-// associations 1125 V100.js
+// associations 1130 V101.js
+// V101 (associations batch 78): Cursed While Claiming the Blessing (The Law & The Feasts, cursed-while-claiming-the-blessing) joins pulpit-vocabulary and two-stage-salvation. One page with its Deeper Dive (StudyModes). Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): pulpit-vocabulary 36 -> 37; two-stage-salvation 54 -> 55.
 // V100 (associations batch 77): Rain on the Seed (Scripture Unfiltered, rain-on-the-seed) joins lost-in-translation and pulpit-vocabulary. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): lost-in-translation 55 -> 56; pulpit-vocabulary 35 -> 36.
 // V98 (Etsy Handover Seed Rebuild 1120 V1 + Summer Is Nigh + New Wine, Old Bottles 1120 V10): three parable studies and their read-throughs replaced whole-file. The Seed Growing Secretly rebuild drops two-stage-salvation and keeps pulpit-vocabulary (doctrines -> [], companion outer-to-inner off, new deck, updated 2026-11-20). Summer Is Nigh rewrite drops two-stage-salvation and keeps kingdom-now. New Wine, Old Bottles keeps its keys (new deck only). Read-throughs still carry no keys. No clusters added, no anchors moved.
@@ -333,7 +335,7 @@ export const CLUSTERS = {
     blurb:
       "Entry by the blood, walk by the bread. The framework the pulpit collapsed into a single step.",
     anchor: "bread-and-wine",
-    expected: 54,
+    expected: 55,
   },
 
   "lost-in-translation": {
@@ -397,7 +399,7 @@ export const CLUSTERS = {
     blurb:
       "Words the pulpit softened, sweetened, or reinvented outright — and what the Hebrew and Greek actually say.",
     anchor: "the-whole-counsel",
-    expected: 36,
+    expected: 37,
   },
 
   "goel-kopher": {
