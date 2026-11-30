@@ -1,4 +1,6 @@
-// associations 1130 V101.js
+// associations 1130 V102.js
+// V102 (associations batch 79): The Tree Between the Mountains (The Law & The Feasts, the-tree-between-the-mountains) joins restored-creation. Opens the Blessing and Cursing trilogy. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): restored-creation 10 -> 11.
 // V101 (associations batch 78): Cursed While Claiming the Blessing (The Law & The Feasts, cursed-while-claiming-the-blessing) joins pulpit-vocabulary and two-stage-salvation. One page with its Deeper Dive (StudyModes). Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): pulpit-vocabulary 36 -> 37; two-stage-salvation 54 -> 55.
 // V100 (associations batch 77): Rain on the Seed (Scripture Unfiltered, rain-on-the-seed) joins lost-in-translation and pulpit-vocabulary. Anchors nothing. No clusters added, no anchors moved.
@@ -447,7 +449,7 @@ export const CLUSTERS = {
     blurb:
       "Eden planted, Eden closed, Eden restored. The arc that ends with the Tree of Knowledge absent and the curse gone.",
     anchor: "paradise-restored",
-    expected: 10,
+    expected: 11,
   },
 
   "cosmology-north": {
