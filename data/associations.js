@@ -1,4 +1,6 @@
-// associations 1130 V102.js
+// associations 1202 V103.js
+// V103 (associations batch 80): The Salt of the Earth (Scripture Unfiltered, the-salt-of-the-earth) joins lost-in-translation, the-priesthood, and two-stage-salvation. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): lost-in-translation 56 -> 57; the-priesthood 10 -> 11; two-stage-salvation 55 -> 56.
 // V102 (associations batch 79): The Tree Between the Mountains (The Law & The Feasts, the-tree-between-the-mountains) joins restored-creation. Opens the Blessing and Cursing trilogy. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): restored-creation 10 -> 11.
 // V101 (associations batch 78): Cursed While Claiming the Blessing (The Law & The Feasts, cursed-while-claiming-the-blessing) joins pulpit-vocabulary and two-stage-salvation. One page with its Deeper Dive (StudyModes). Anchors nothing. No clusters added, no anchors moved.
@@ -337,7 +339,7 @@ export const CLUSTERS = {
     blurb:
       "Entry by the blood, walk by the bread. The framework the pulpit collapsed into a single step.",
     anchor: "bread-and-wine",
-    expected: 55,
+    expected: 56,
   },
 
   "lost-in-translation": {
@@ -345,7 +347,7 @@ export const CLUSTERS = {
     blurb:
       "Helel became Lucifer. Kappōret became a mercy seat. Qesheth became a rainbow. Har Mo'ed became Megiddo. What the English buried, and what it cost.",
     anchor: "the-lucifer-deception",
-    expected: 56,
+    expected: 57,
   },
 
   "kingdom-now": {
@@ -481,7 +483,7 @@ export const CLUSTERS = {
     blurb:
       "From Eden to Melchizedek to the Son — the charge Yahuah gives, takes back from unfaithful keepers, and raises again.",
     anchor: "the-higher-priesthood",
-    expected: 10,
+    expected: 11,
   },
 };
 
