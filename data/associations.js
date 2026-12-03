@@ -1,4 +1,6 @@
-// associations 1202 V103.js
+// associations 1203 V104.js
+// V104 (Kept by Appointment 1203 V2): Kept by Appointment (The Law & The Feasts, kept-by-appointment) joins the-moedim, cosmology-north, and lost-in-translation. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): the-moedim 22 -> 23; cosmology-north 7 -> 8; lost-in-translation 57 -> 58.
 // V103 (associations batch 80): The Salt of the Earth (Scripture Unfiltered, the-salt-of-the-earth) joins lost-in-translation, the-priesthood, and two-stage-salvation. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): lost-in-translation 56 -> 57; the-priesthood 10 -> 11; two-stage-salvation 55 -> 56.
 // V102 (associations batch 79): The Tree Between the Mountains (The Law & The Feasts, the-tree-between-the-mountains) joins restored-creation. Opens the Blessing and Cursing trilogy. Anchors nothing. No clusters added, no anchors moved.
@@ -347,7 +349,7 @@ export const CLUSTERS = {
     blurb:
       "Helel became Lucifer. Kappōret became a mercy seat. Qesheth became a rainbow. Har Mo'ed became Megiddo. What the English buried, and what it cost.",
     anchor: "the-lucifer-deception",
-    expected: 57,
+    expected: 58,
   },
 
   "kingdom-now": {
@@ -443,7 +445,7 @@ export const CLUSTERS = {
     blurb:
       "Yahuah's moedim as He set them — the days, the timing, and what was kept on each.",
     anchor: "seven-feasts-in-exodus",
-    expected: 22,
+    expected: 23,
   },
 
   "restored-creation": {
@@ -459,7 +461,7 @@ export const CLUSTERS = {
     blurb:
       "The shape of what Yahuah made, the direction of His dwelling, and the machine built to hide both.",
     anchor: "throne-above-the-north",
-    expected: 7,
+    expected: 8,
   },
 
   "foreign-fire": {
