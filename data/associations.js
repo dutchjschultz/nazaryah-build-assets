@@ -1,4 +1,6 @@
-// associations 1204 V105.js
+// associations 1204 V106.js
+// V106 (Gold Silver and Clay Etsy Package 1204 V1): Gold, Silver, and Clay (Scripture Unfiltered, gold-silver-and-clay) joins two-stage-salvation, whose-righteousness, and restored-creation. Revelation's Words, Part Two. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): two-stage-salvation 56 -> 57; whose-righteousness 14 -> 15; restored-creation 12 -> 13.
 // V105 (associations batch 81): The Sea (Scripture Unfiltered, the-sea) joins pulpit-vocabulary and restored-creation. Opens the Revelation's Words series. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): pulpit-vocabulary 37 -> 38; restored-creation 11 -> 12.
 // V104 (Kept by Appointment 1203 V2): Kept by Appointment (The Law & The Feasts, kept-by-appointment) joins the-moedim, cosmology-north, and lost-in-translation. Anchors nothing. No clusters added, no anchors moved.
@@ -343,7 +345,7 @@ export const CLUSTERS = {
     blurb:
       "Entry by the blood, walk by the bread. The framework the pulpit collapsed into a single step.",
     anchor: "bread-and-wine",
-    expected: 56,
+    expected: 57,
   },
 
   "lost-in-translation": {
@@ -383,7 +385,7 @@ export const CLUSTERS = {
     blurb:
       "Fruit belongs to the owner of the tree. The covering belongs to the one who made it. Self-generated righteousness has always been filthy rags.",
     anchor: "clothed-by-the-owner",
-    expected: 14,
+    expected: 15,
   },
 
   "garments-and-covering": {
@@ -455,7 +457,7 @@ export const CLUSTERS = {
     blurb:
       "Eden planted, Eden closed, Eden restored. The arc that ends with the Tree of Knowledge absent and the curse gone.",
     anchor: "paradise-restored",
-    expected: 12,
+    expected: 13,
   },
 
   "cosmology-north": {
