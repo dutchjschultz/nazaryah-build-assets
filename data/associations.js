@@ -1,4 +1,6 @@
-// associations 1203 V104.js
+// associations 1204 V105.js
+// V105 (associations batch 81): The Sea (Scripture Unfiltered, the-sea) joins pulpit-vocabulary and restored-creation. Opens the Revelation's Words series. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): pulpit-vocabulary 37 -> 38; restored-creation 11 -> 12.
 // V104 (Kept by Appointment 1203 V2): Kept by Appointment (The Law & The Feasts, kept-by-appointment) joins the-moedim, cosmology-north, and lost-in-translation. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): the-moedim 22 -> 23; cosmology-north 7 -> 8; lost-in-translation 57 -> 58.
 // V103 (associations batch 80): The Salt of the Earth (Scripture Unfiltered, the-salt-of-the-earth) joins lost-in-translation, the-priesthood, and two-stage-salvation. Anchors nothing. No clusters added, no anchors moved.
@@ -405,7 +407,7 @@ export const CLUSTERS = {
     blurb:
       "Words the pulpit softened, sweetened, or reinvented outright — and what the Hebrew and Greek actually say.",
     anchor: "the-whole-counsel",
-    expected: 37,
+    expected: 38,
   },
 
   "goel-kopher": {
@@ -453,7 +455,7 @@ export const CLUSTERS = {
     blurb:
       "Eden planted, Eden closed, Eden restored. The arc that ends with the Tree of Knowledge absent and the curse gone.",
     anchor: "paradise-restored",
-    expected: 11,
+    expected: 12,
   },
 
   "cosmology-north": {
