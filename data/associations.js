@@ -1,4 +1,6 @@
-// associations 1204 V106.js
+// associations 1204 V107.js
+// V107 (Why Was He Sent Etsy Package 1204 V1): Why Was He Sent? (Buried in Plain Sight, why-was-he-sent) joins how-yahuah-speaks, trinity-examined, and two-stage-salvation. Answers a church sign; points to a coming investigation. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): how-yahuah-speaks 22 -> 23; trinity-examined 44 -> 45; two-stage-salvation 57 -> 58.
 // V106 (Gold Silver and Clay Etsy Package 1204 V1): Gold, Silver, and Clay (Scripture Unfiltered, gold-silver-and-clay) joins two-stage-salvation, whose-righteousness, and restored-creation. Revelation's Words, Part Two. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): two-stage-salvation 56 -> 57; whose-righteousness 14 -> 15; restored-creation 12 -> 13.
 // V105 (associations batch 81): The Sea (Scripture Unfiltered, the-sea) joins pulpit-vocabulary and restored-creation. Opens the Revelation's Words series. Anchors nothing. No clusters added, no anchors moved.
@@ -345,7 +347,7 @@ export const CLUSTERS = {
     blurb:
       "Entry by the blood, walk by the bread. The framework the pulpit collapsed into a single step.",
     anchor: "bread-and-wine",
-    expected: 57,
+    expected: 58,
   },
 
   "lost-in-translation": {
@@ -369,7 +371,7 @@ export const CLUSTERS = {
     blurb:
       "The sky, the letters, the words, and at last His own Son. He has already spoken — the question is whether we will hear what was given.",
     anchor: "heavens-letters-words-son",
-    expected: 22,
+    expected: 23,
   },
 
   "the-second-adam": {
@@ -481,7 +483,7 @@ export const CLUSTERS = {
     blurb:
       "The Godhead the text actually shows. Every throne vision names two, not three; worship and service sort the same way — the pattern the doctrine has to explain away.",
     anchor: "the-throne-and-the-right-hand",
-    expected: 44,
+    expected: 45,
   },
 
   "the-priesthood": {
