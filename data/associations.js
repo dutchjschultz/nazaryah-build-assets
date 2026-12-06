@@ -1,4 +1,6 @@
-// associations 1204 V107.js
+// associations 1206 V108.js
+// V108 (Deep and the Pit Etsy Package 1206 V1): The Deep and the Pit (Scripture Unfiltered, the-deep-and-the-pit) joins lost-in-translation, pulpit-vocabulary, and restored-creation. Revelation's Words, Part Three. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): lost-in-translation 58 -> 59; pulpit-vocabulary 38 -> 39; restored-creation 13 -> 14.
 // V107 (Why Was He Sent Etsy Package 1204 V1): Why Was He Sent? (Buried in Plain Sight, why-was-he-sent) joins how-yahuah-speaks, trinity-examined, and two-stage-salvation. Answers a church sign; points to a coming investigation. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): how-yahuah-speaks 22 -> 23; trinity-examined 44 -> 45; two-stage-salvation 57 -> 58.
 // V106 (Gold Silver and Clay Etsy Package 1204 V1): Gold, Silver, and Clay (Scripture Unfiltered, gold-silver-and-clay) joins two-stage-salvation, whose-righteousness, and restored-creation. Revelation's Words, Part Two. Anchors nothing. No clusters added, no anchors moved.
@@ -355,7 +357,7 @@ export const CLUSTERS = {
     blurb:
       "Helel became Lucifer. Kappōret became a mercy seat. Qesheth became a rainbow. Har Mo'ed became Megiddo. What the English buried, and what it cost.",
     anchor: "the-lucifer-deception",
-    expected: 58,
+    expected: 59,
   },
 
   "kingdom-now": {
@@ -411,7 +413,7 @@ export const CLUSTERS = {
     blurb:
       "Words the pulpit softened, sweetened, or reinvented outright — and what the Hebrew and Greek actually say.",
     anchor: "the-whole-counsel",
-    expected: 38,
+    expected: 39,
   },
 
   "goel-kopher": {
@@ -459,7 +461,7 @@ export const CLUSTERS = {
     blurb:
       "Eden planted, Eden closed, Eden restored. The arc that ends with the Tree of Knowledge absent and the curse gone.",
     anchor: "paradise-restored",
-    expected: 13,
+    expected: 14,
   },
 
   "cosmology-north": {
