@@ -1,4 +1,6 @@
-// associations 1206 V108.js
+// associations 1206 V109.js
+// V109 (Mistaken Identity Etsy Package 1206 V1): two trilogies in The Root. Wisdom: the-voice-in-the-street joins trinity-examined, pulpit-vocabulary; before-the-hills joins trinity-examined; who-carries-her joins two-stage-salvation, trinity-examined. The Word: and-yahuah-said joins how-yahuah-speaks, trinity-examined; in-the-beginning joins trinity-examined, lost-in-translation, how-yahuah-speaks; words-that-were-not-his joins light-and-lamp, how-yahuah-speaks, trinity-examined. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): trinity-examined 45 -> 51; how-yahuah-speaks 23 -> 26; pulpit-vocabulary 39 -> 40; two-stage-salvation 58 -> 59; lost-in-translation 59 -> 60; light-and-lamp 11 -> 12.
 // V108 (Deep and the Pit Etsy Package 1206 V1): The Deep and the Pit (Scripture Unfiltered, the-deep-and-the-pit) joins lost-in-translation, pulpit-vocabulary, and restored-creation. Revelation's Words, Part Three. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): lost-in-translation 58 -> 59; pulpit-vocabulary 38 -> 39; restored-creation 13 -> 14.
 // V107 (Why Was He Sent Etsy Package 1204 V1): Why Was He Sent? (Buried in Plain Sight, why-was-he-sent) joins how-yahuah-speaks, trinity-examined, and two-stage-salvation. Answers a church sign; points to a coming investigation. Anchors nothing. No clusters added, no anchors moved.
@@ -349,7 +351,7 @@ export const CLUSTERS = {
     blurb:
       "Entry by the blood, walk by the bread. The framework the pulpit collapsed into a single step.",
     anchor: "bread-and-wine",
-    expected: 58,
+    expected: 59,
   },
 
   "lost-in-translation": {
@@ -357,7 +359,7 @@ export const CLUSTERS = {
     blurb:
       "Helel became Lucifer. Kappōret became a mercy seat. Qesheth became a rainbow. Har Mo'ed became Megiddo. What the English buried, and what it cost.",
     anchor: "the-lucifer-deception",
-    expected: 59,
+    expected: 60,
   },
 
   "kingdom-now": {
@@ -373,7 +375,7 @@ export const CLUSTERS = {
     blurb:
       "The sky, the letters, the words, and at last His own Son. He has already spoken — the question is whether we will hear what was given.",
     anchor: "heavens-letters-words-son",
-    expected: 23,
+    expected: 26,
   },
 
   "the-second-adam": {
@@ -413,7 +415,7 @@ export const CLUSTERS = {
     blurb:
       "Words the pulpit softened, sweetened, or reinvented outright — and what the Hebrew and Greek actually say.",
     anchor: "the-whole-counsel",
-    expected: 39,
+    expected: 40,
   },
 
   "goel-kopher": {
@@ -445,7 +447,7 @@ export const CLUSTERS = {
     blurb:
       "Yahuah is the source; the Son is the lamp that bears it. The Father speaks, the Son delivers. The impression is not the engraver.",
     anchor: "the-bearer-1-light-and-lamp",
-    expected: 11,
+    expected: 12,
   },
 
   "the-moedim": {
@@ -485,7 +487,7 @@ export const CLUSTERS = {
     blurb:
       "The Godhead the text actually shows. Every throne vision names two, not three; worship and service sort the same way — the pattern the doctrine has to explain away.",
     anchor: "the-throne-and-the-right-hand",
-    expected: 45,
+    expected: 51,
   },
 
   "the-priesthood": {
