@@ -1,4 +1,6 @@
-// associations 1208 V110.js
+// associations 1209 V111.js
+// V111 (One Throne Many Seated 1209 V1): One Throne, Many Seated (The Root, one-throne-many-seated) joins delegated-authority and trinity-examined. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): delegated-authority 26 -> 27; trinity-examined 51 -> 52.
 // V110 (Finger That Writes Etsy Package 1208 V2): The Finger That Writes (Scripture Unfiltered, the-finger-that-writes) joins how-yahuah-speaks, two-stage-salvation, and trinity-examined. It replaces The Finger of Yahuah (the-finger-of-yahuah, retired; it carried trinity-examined and lost-in-translation; 301 to the new slug). Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): how-yahuah-speaks 26 -> 27; two-stage-salvation 59 -> 60; lost-in-translation 60 -> 59; trinity-examined 51 -> 51 (one out, one in).
 // V109 (Mistaken Identity Etsy Package 1206 V1): two trilogies in The Root. Wisdom: the-voice-in-the-street joins trinity-examined, pulpit-vocabulary; before-the-hills joins trinity-examined; who-carries-her joins two-stage-salvation, trinity-examined. The Word: and-yahuah-said joins how-yahuah-speaks, trinity-examined; in-the-beginning joins trinity-examined, lost-in-translation, how-yahuah-speaks; words-that-were-not-his joins light-and-lamp, how-yahuah-speaks, trinity-examined. Anchors nothing. No clusters added, no anchors moved.
@@ -409,7 +411,7 @@ export const CLUSTERS = {
     blurb:
       "Authority given, never seized. The Son at the right hand, the heirs in His throne, and the kingdom handed back to the Father.",
     anchor: "the-throne-and-the-right-hand",
-    expected: 26,
+    expected: 27,
   },
 
   "pulpit-vocabulary": {
@@ -489,7 +491,7 @@ export const CLUSTERS = {
     blurb:
       "The Godhead the text actually shows. Every throne vision names two, not three; worship and service sort the same way — the pattern the doctrine has to explain away.",
     anchor: "the-throne-and-the-right-hand",
-    expected: 51,
+    expected: 52,
   },
 
   "the-priesthood": {
