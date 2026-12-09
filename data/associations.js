@@ -1,4 +1,6 @@
-// associations 1206 V109.js
+// associations 1208 V110.js
+// V110 (Finger That Writes Etsy Package 1208 V2): The Finger That Writes (Scripture Unfiltered, the-finger-that-writes) joins how-yahuah-speaks, two-stage-salvation, and trinity-examined. It replaces The Finger of Yahuah (the-finger-of-yahuah, retired; it carried trinity-examined and lost-in-translation; 301 to the new slug). Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): how-yahuah-speaks 26 -> 27; two-stage-salvation 59 -> 60; lost-in-translation 60 -> 59; trinity-examined 51 -> 51 (one out, one in).
 // V109 (Mistaken Identity Etsy Package 1206 V1): two trilogies in The Root. Wisdom: the-voice-in-the-street joins trinity-examined, pulpit-vocabulary; before-the-hills joins trinity-examined; who-carries-her joins two-stage-salvation, trinity-examined. The Word: and-yahuah-said joins how-yahuah-speaks, trinity-examined; in-the-beginning joins trinity-examined, lost-in-translation, how-yahuah-speaks; words-that-were-not-his joins light-and-lamp, how-yahuah-speaks, trinity-examined. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): trinity-examined 45 -> 51; how-yahuah-speaks 23 -> 26; pulpit-vocabulary 39 -> 40; two-stage-salvation 58 -> 59; lost-in-translation 59 -> 60; light-and-lamp 11 -> 12.
 // V108 (Deep and the Pit Etsy Package 1206 V1): The Deep and the Pit (Scripture Unfiltered, the-deep-and-the-pit) joins lost-in-translation, pulpit-vocabulary, and restored-creation. Revelation's Words, Part Three. Anchors nothing. No clusters added, no anchors moved.
@@ -351,7 +353,7 @@ export const CLUSTERS = {
     blurb:
       "Entry by the blood, walk by the bread. The framework the pulpit collapsed into a single step.",
     anchor: "bread-and-wine",
-    expected: 59,
+    expected: 60,
   },
 
   "lost-in-translation": {
@@ -359,7 +361,7 @@ export const CLUSTERS = {
     blurb:
       "Helel became Lucifer. Kappōret became a mercy seat. Qesheth became a rainbow. Har Mo'ed became Megiddo. What the English buried, and what it cost.",
     anchor: "the-lucifer-deception",
-    expected: 60,
+    expected: 59,
   },
 
   "kingdom-now": {
@@ -375,7 +377,7 @@ export const CLUSTERS = {
     blurb:
       "The sky, the letters, the words, and at last His own Son. He has already spoken — the question is whether we will hear what was given.",
     anchor: "heavens-letters-words-son",
-    expected: 26,
+    expected: 27,
   },
 
   "the-second-adam": {
