@@ -1,4 +1,6 @@
-// associations 1209 V111.js
+// associations 1212 V112.js
+// V112 (What the Trinity Takes Away 1212 V1): What the Trinity Takes Away (The Counterfeit Throne, what-the-trinity-takes-away) joins trinity-examined, the-second-adam, and restored-creation. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): trinity-examined 52 -> 53; the-second-adam 7 -> 8; restored-creation 14 -> 15.
 // V111 (One Throne Many Seated 1209 V1): One Throne, Many Seated (The Root, one-throne-many-seated) joins delegated-authority and trinity-examined. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): delegated-authority 26 -> 27; trinity-examined 51 -> 52.
 // V110 (Finger That Writes Etsy Package 1208 V2): The Finger That Writes (Scripture Unfiltered, the-finger-that-writes) joins how-yahuah-speaks, two-stage-salvation, and trinity-examined. It replaces The Finger of Yahuah (the-finger-of-yahuah, retired; it carried trinity-examined and lost-in-translation; 301 to the new slug). Anchors nothing. No clusters added, no anchors moved.
@@ -387,7 +389,7 @@ export const CLUSTERS = {
     blurb:
       "The image was sonship. Adam lost it, Seth inherited the loss, and the Second Adam put it back on every man who trusts Him.",
     anchor: "the-bearer-2-unseen-and-image",
-    expected: 7,
+    expected: 8,
   },
 
   "whose-righteousness": {
@@ -467,7 +469,7 @@ export const CLUSTERS = {
     blurb:
       "Eden planted, Eden closed, Eden restored. The arc that ends with the Tree of Knowledge absent and the curse gone.",
     anchor: "paradise-restored",
-    expected: 14,
+    expected: 15,
   },
 
   "cosmology-north": {
@@ -491,7 +493,7 @@ export const CLUSTERS = {
     blurb:
       "The Godhead the text actually shows. Every throne vision names two, not three; worship and service sort the same way — the pattern the doctrine has to explain away.",
     anchor: "the-throne-and-the-right-hand",
-    expected: 52,
+    expected: 53,
   },
 
   "the-priesthood": {
