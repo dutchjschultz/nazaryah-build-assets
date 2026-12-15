@@ -1,4 +1,6 @@
-// associations 1212 V112.js
+// associations 1214 V113.js
+// V113 (Backward Humility Etsy Package 1214 V1): Backward Humility trilogy (Buried in Plain Sight). a-summons-not-a-home joins pulpit-vocabulary; the-heel-grabber-within joins pulpit-vocabulary and two-stage-salvation; saints-not-sinners joins pulpit-vocabulary and two-stage-salvation. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): pulpit-vocabulary 40 -> 43; two-stage-salvation 60 -> 62.
 // V112 (What the Trinity Takes Away 1212 V1): What the Trinity Takes Away (The Counterfeit Throne, what-the-trinity-takes-away) joins trinity-examined, the-second-adam, and restored-creation. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): trinity-examined 52 -> 53; the-second-adam 7 -> 8; restored-creation 14 -> 15.
 // V111 (One Throne Many Seated 1209 V1): One Throne, Many Seated (The Root, one-throne-many-seated) joins delegated-authority and trinity-examined. Anchors nothing. No clusters added, no anchors moved.
@@ -357,7 +359,7 @@ export const CLUSTERS = {
     blurb:
       "Entry by the blood, walk by the bread. The framework the pulpit collapsed into a single step.",
     anchor: "bread-and-wine",
-    expected: 60,
+    expected: 62,
   },
 
   "lost-in-translation": {
@@ -421,7 +423,7 @@ export const CLUSTERS = {
     blurb:
       "Words the pulpit softened, sweetened, or reinvented outright — and what the Hebrew and Greek actually say.",
     anchor: "the-whole-counsel",
-    expected: 40,
+    expected: 43,
   },
 
   "goel-kopher": {
