@@ -1,4 +1,6 @@
-// associations 1214 V113.js
+// associations 1216 V114.js
+// V114 (Put an M on It 1216 V1): Put an M on It (The Root, put-an-m-on-it) joins light-and-lamp and trinity-examined. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): light-and-lamp 12 -> 13; trinity-examined 53 -> 54.
 // V113 (Backward Humility Etsy Package 1214 V1): Backward Humility trilogy (Buried in Plain Sight). a-summons-not-a-home joins pulpit-vocabulary; the-heel-grabber-within joins pulpit-vocabulary and two-stage-salvation; saints-not-sinners joins pulpit-vocabulary and two-stage-salvation. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): pulpit-vocabulary 40 -> 43; two-stage-salvation 60 -> 62.
 // V112 (What the Trinity Takes Away 1212 V1): What the Trinity Takes Away (The Counterfeit Throne, what-the-trinity-takes-away) joins trinity-examined, the-second-adam, and restored-creation. Anchors nothing. No clusters added, no anchors moved.
@@ -455,7 +457,7 @@ export const CLUSTERS = {
     blurb:
       "Yahuah is the source; the Son is the lamp that bears it. The Father speaks, the Son delivers. The impression is not the engraver.",
     anchor: "the-bearer-1-light-and-lamp",
-    expected: 12,
+    expected: 13,
   },
 
   "the-moedim": {
@@ -495,7 +497,7 @@ export const CLUSTERS = {
     blurb:
       "The Godhead the text actually shows. Every throne vision names two, not three; worship and service sort the same way — the pattern the doctrine has to explain away.",
     anchor: "the-throne-and-the-right-hand",
-    expected: 53,
+    expected: 54,
   },
 
   "the-priesthood": {
