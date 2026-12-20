@@ -1,4 +1,6 @@
-// associations 1216 V114.js
+// associations 1220 V115.js
+// V115 (Three Letters Etsy Package 1220 V1), all The Root: the-hook-between-them joins goel-kopher and trinity-examined; i-will-and-he-shall and in-his-fathers-name each join delegated-authority and trinity-examined. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): goel-kopher 27 -> 28; delegated-authority 27 -> 29; trinity-examined 54 -> 57.
 // V114 (Put an M on It 1216 V1): Put an M on It (The Root, put-an-m-on-it) joins light-and-lamp and trinity-examined. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): light-and-lamp 12 -> 13; trinity-examined 53 -> 54.
 // V113 (Backward Humility Etsy Package 1214 V1): Backward Humility trilogy (Buried in Plain Sight). a-summons-not-a-home joins pulpit-vocabulary; the-heel-grabber-within joins pulpit-vocabulary and two-stage-salvation; saints-not-sinners joins pulpit-vocabulary and two-stage-salvation. Anchors nothing. No clusters added, no anchors moved.
@@ -417,7 +419,7 @@ export const CLUSTERS = {
     blurb:
       "Authority given, never seized. The Son at the right hand, the heirs in His throne, and the kingdom handed back to the Father.",
     anchor: "the-throne-and-the-right-hand",
-    expected: 27,
+    expected: 29,
   },
 
   "pulpit-vocabulary": {
@@ -433,7 +435,7 @@ export const CLUSTERS = {
     blurb:
       "Yahuah as sole Redeemer, the Son as the price paid. The legal spine under the whole atonement question.",
     anchor: "the-redeemer-who-never-needed-redeeming",
-    expected: 27,
+    expected: 28,
   },
 
   "the-mishkan": {
@@ -497,7 +499,7 @@ export const CLUSTERS = {
     blurb:
       "The Godhead the text actually shows. Every throne vision names two, not three; worship and service sort the same way — the pattern the doctrine has to explain away.",
     anchor: "the-throne-and-the-right-hand",
-    expected: 54,
+    expected: 57,
   },
 
   "the-priesthood": {
