@@ -1,4 +1,6 @@
-// associations 1220 V115.js
+// associations 1220 V116.js
+// V116 (The Christian Suit Etsy Package 1220 V1): The Christian Suit (Buried in Plain Sight, the-christian-suit) joins garments-and-covering. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): garments-and-covering 7 -> 8.
 // V115 (Three Letters Etsy Package 1220 V1), all The Root: the-hook-between-them joins goel-kopher and trinity-examined; i-will-and-he-shall and in-his-fathers-name each join delegated-authority and trinity-examined. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): goel-kopher 27 -> 28; delegated-authority 27 -> 29; trinity-examined 54 -> 57.
 // V114 (Put an M on It 1216 V1): Put an M on It (The Root, put-an-m-on-it) joins light-and-lamp and trinity-examined. Anchors nothing. No clusters added, no anchors moved.
@@ -411,7 +413,7 @@ export const CLUSTERS = {
     blurb:
       "Beged, ketonet, simlah, fine linen — from fig leaves to the robe of the bride. What you wear declares who covered you.",
     anchor: "clothed-by-the-owner",
-    expected: 7,
+    expected: 8,
   },
 
   "delegated-authority": {
