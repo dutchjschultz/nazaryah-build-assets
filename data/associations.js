@@ -1,4 +1,6 @@
-// associations 1220 V116.js
+// associations 1223 V117.js
+// V117 (The Eastward Direction Etsy Package 1223 V2): The Eastward Direction (Scripture Unfiltered, the-eastward-direction) joins restored-creation and the-mishkan. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): restored-creation 15 -> 16; the-mishkan 38 -> 39.
 // V116 (The Christian Suit Etsy Package 1220 V1): The Christian Suit (Buried in Plain Sight, the-christian-suit) joins garments-and-covering. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): garments-and-covering 7 -> 8.
 // V115 (Three Letters Etsy Package 1220 V1), all The Root: the-hook-between-them joins goel-kopher and trinity-examined; i-will-and-he-shall and in-his-fathers-name each join delegated-authority and trinity-examined. Anchors nothing. No clusters added, no anchors moved.
@@ -445,7 +447,7 @@ export const CLUSTERS = {
     blurb:
       "The structure Yahuah designed: ark, cover, veil, garments — and who may pass through what.",
     anchor: "ark-of-covering",
-    expected: 38,
+    expected: 39,
   },
 
   "yom-kippur": {
@@ -477,7 +479,7 @@ export const CLUSTERS = {
     blurb:
       "Eden planted, Eden closed, Eden restored. The arc that ends with the Tree of Knowledge absent and the curse gone.",
     anchor: "paradise-restored",
-    expected: 15,
+    expected: 16,
   },
 
   "cosmology-north": {
