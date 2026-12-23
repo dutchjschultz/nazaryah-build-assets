@@ -1,4 +1,6 @@
-// associations 1223 V117.js
+// associations 1223 V118.js
+// V118 (Letters to the Trinity Page Etsy Package 1223 V1), all The Root: every-road-leads-to-the-father joins delegated-authority and trinity-examined; like-father-like-son joins the-second-adam and trinity-examined; signed-and-finished joins goel-kopher and trinity-examined. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): delegated-authority 29 -> 30; the-second-adam 8 -> 9; goel-kopher 28 -> 29; trinity-examined 57 -> 60.
 // V117 (The Eastward Direction Etsy Package 1223 V2): The Eastward Direction (Scripture Unfiltered, the-eastward-direction) joins restored-creation and the-mishkan. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): restored-creation 15 -> 16; the-mishkan 38 -> 39.
 // V116 (The Christian Suit Etsy Package 1220 V1): The Christian Suit (Buried in Plain Sight, the-christian-suit) joins garments-and-covering. Anchors nothing. No clusters added, no anchors moved.
@@ -399,7 +401,7 @@ export const CLUSTERS = {
     blurb:
       "The image was sonship. Adam lost it, Seth inherited the loss, and the Second Adam put it back on every man who trusts Him.",
     anchor: "the-bearer-2-unseen-and-image",
-    expected: 8,
+    expected: 9,
   },
 
   "whose-righteousness": {
@@ -423,7 +425,7 @@ export const CLUSTERS = {
     blurb:
       "Authority given, never seized. The Son at the right hand, the heirs in His throne, and the kingdom handed back to the Father.",
     anchor: "the-throne-and-the-right-hand",
-    expected: 29,
+    expected: 30,
   },
 
   "pulpit-vocabulary": {
@@ -439,7 +441,7 @@ export const CLUSTERS = {
     blurb:
       "Yahuah as sole Redeemer, the Son as the price paid. The legal spine under the whole atonement question.",
     anchor: "the-redeemer-who-never-needed-redeeming",
-    expected: 28,
+    expected: 29,
   },
 
   "the-mishkan": {
@@ -503,7 +505,7 @@ export const CLUSTERS = {
     blurb:
       "The Godhead the text actually shows. Every throne vision names two, not three; worship and service sort the same way — the pattern the doctrine has to explain away.",
     anchor: "the-throne-and-the-right-hand",
-    expected: 57,
+    expected: 60,
   },
 
   "the-priesthood": {
