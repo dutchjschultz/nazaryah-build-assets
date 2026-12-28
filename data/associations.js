@@ -1,4 +1,6 @@
-// associations 1223 V118.js
+// associations 1228 V119.js
+// V119 (The Dragon and the Seed Etsy Package 1228 V2): The Dragon and the Seed (The Counterfeit Throne, the-dragon-and-the-seed) joins trinity-examined and the-second-adam. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): trinity-examined 60 -> 61; the-second-adam 9 -> 10.
 // V118 (Letters to the Trinity Page Etsy Package 1223 V1), all The Root: every-road-leads-to-the-father joins delegated-authority and trinity-examined; like-father-like-son joins the-second-adam and trinity-examined; signed-and-finished joins goel-kopher and trinity-examined. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): delegated-authority 29 -> 30; the-second-adam 8 -> 9; goel-kopher 28 -> 29; trinity-examined 57 -> 60.
 // V117 (The Eastward Direction Etsy Package 1223 V2): The Eastward Direction (Scripture Unfiltered, the-eastward-direction) joins restored-creation and the-mishkan. Anchors nothing. No clusters added, no anchors moved.
@@ -401,7 +403,7 @@ export const CLUSTERS = {
     blurb:
       "The image was sonship. Adam lost it, Seth inherited the loss, and the Second Adam put it back on every man who trusts Him.",
     anchor: "the-bearer-2-unseen-and-image",
-    expected: 9,
+    expected: 10,
   },
 
   "whose-righteousness": {
@@ -505,7 +507,7 @@ export const CLUSTERS = {
     blurb:
       "The Godhead the text actually shows. Every throne vision names two, not three; worship and service sort the same way — the pattern the doctrine has to explain away.",
     anchor: "the-throne-and-the-right-hand",
-    expected: 60,
+    expected: 61,
   },
 
   "the-priesthood": {
