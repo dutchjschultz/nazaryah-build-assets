@@ -1,4 +1,6 @@
-// associations 1229 V120.js
+// associations 1229 V121.js
+// V121 (The Bow and the Perfect Light Etsy Package 1229 V1): The Bow and the Perfect Light (Buried in Plain Sight, the-bow-and-the-perfect-light) joins cosmology-north and light-and-lamp. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): cosmology-north 8 -> 9; light-and-lamp 13 -> 14.
 // V120 (Nobody Is in Hell Yet Etsy Package 1229 V1): Nobody Is in Hell Yet (Buried in Plain Sight, nobody-is-in-hell-yet) joins pulpit-vocabulary, lost-in-translation, and foreign-fire. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): pulpit-vocabulary 43 -> 44; lost-in-translation 59 -> 60; foreign-fire 38 -> 39.
 // V119 (The Dragon and the Seed Etsy Package 1228 V2): The Dragon and the Seed (The Counterfeit Throne, the-dragon-and-the-seed) joins trinity-examined and the-second-adam. Anchors nothing. No clusters added, no anchors moved.
@@ -469,7 +471,7 @@ export const CLUSTERS = {
     blurb:
       "Yahuah is the source; the Son is the lamp that bears it. The Father speaks, the Son delivers. The impression is not the engraver.",
     anchor: "the-bearer-1-light-and-lamp",
-    expected: 13,
+    expected: 14,
   },
 
   "the-moedim": {
@@ -493,7 +495,7 @@ export const CLUSTERS = {
     blurb:
       "The shape of what Yahuah made, the direction of His dwelling, and the machine built to hide both.",
     anchor: "throne-above-the-north",
-    expected: 8,
+    expected: 9,
   },
 
   "foreign-fire": {
