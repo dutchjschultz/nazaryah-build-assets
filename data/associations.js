@@ -1,4 +1,6 @@
-// associations 1228 V119.js
+// associations 1229 V120.js
+// V120 (Nobody Is in Hell Yet Etsy Package 1229 V1): Nobody Is in Hell Yet (Buried in Plain Sight, nobody-is-in-hell-yet) joins pulpit-vocabulary, lost-in-translation, and foreign-fire. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): pulpit-vocabulary 43 -> 44; lost-in-translation 59 -> 60; foreign-fire 38 -> 39.
 // V119 (The Dragon and the Seed Etsy Package 1228 V2): The Dragon and the Seed (The Counterfeit Throne, the-dragon-and-the-seed) joins trinity-examined and the-second-adam. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): trinity-examined 60 -> 61; the-second-adam 9 -> 10.
 // V118 (Letters to the Trinity Page Etsy Package 1223 V1), all The Root: every-road-leads-to-the-father joins delegated-authority and trinity-examined; like-father-like-son joins the-second-adam and trinity-examined; signed-and-finished joins goel-kopher and trinity-examined. Anchors nothing. No clusters added, no anchors moved.
@@ -379,7 +381,7 @@ export const CLUSTERS = {
     blurb:
       "Helel became Lucifer. Kappōret became a mercy seat. Qesheth became a rainbow. Har Mo'ed became Megiddo. What the English buried, and what it cost.",
     anchor: "the-lucifer-deception",
-    expected: 59,
+    expected: 60,
   },
 
   "kingdom-now": {
@@ -435,7 +437,7 @@ export const CLUSTERS = {
     blurb:
       "Words the pulpit softened, sweetened, or reinvented outright — and what the Hebrew and Greek actually say.",
     anchor: "the-whole-counsel",
-    expected: 43,
+    expected: 44,
   },
 
   "goel-kopher": {
@@ -499,7 +501,7 @@ export const CLUSTERS = {
     blurb:
       "Borrowed worship, borrowed names, borrowed fire — traced back to where it was struck.",
     anchor: "esther-ishtar-marduk",
-    expected: 38,
+    expected: 39,
   },
 
   "trinity-examined": {
