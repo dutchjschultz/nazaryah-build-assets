@@ -1,4 +1,6 @@
-// associations 1229 V121.js
+// associations 1229 V122.js
+// V122 (No More Sea Etsy Package 1229 V1): No More Sea (The Root, no-more-sea) joins pulpit-vocabulary and restored-creation. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): pulpit-vocabulary 44 -> 45; restored-creation 16 -> 17.
 // V121 (The Bow and the Perfect Light Etsy Package 1229 V1): The Bow and the Perfect Light (Buried in Plain Sight, the-bow-and-the-perfect-light) joins cosmology-north and light-and-lamp. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): cosmology-north 8 -> 9; light-and-lamp 13 -> 14.
 // V120 (Nobody Is in Hell Yet Etsy Package 1229 V1): Nobody Is in Hell Yet (Buried in Plain Sight, nobody-is-in-hell-yet) joins pulpit-vocabulary, lost-in-translation, and foreign-fire. Anchors nothing. No clusters added, no anchors moved.
@@ -439,7 +441,7 @@ export const CLUSTERS = {
     blurb:
       "Words the pulpit softened, sweetened, or reinvented outright — and what the Hebrew and Greek actually say.",
     anchor: "the-whole-counsel",
-    expected: 44,
+    expected: 45,
   },
 
   "goel-kopher": {
@@ -487,7 +489,7 @@ export const CLUSTERS = {
     blurb:
       "Eden planted, Eden closed, Eden restored. The arc that ends with the Tree of Knowledge absent and the curse gone.",
     anchor: "paradise-restored",
-    expected: 16,
+    expected: 17,
   },
 
   "cosmology-north": {
