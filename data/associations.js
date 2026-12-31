@@ -1,4 +1,6 @@
-// associations 1229 V122.js
+// associations 1231 V123.js
+// V123 (The Scarlet Line Etsy Package 1231 V1): The Scarlet Line (The Root, the-scarlet-line) joins lost-in-translation and pulpit-vocabulary. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): lost-in-translation 60 -> 61; pulpit-vocabulary 45 -> 46.
 // V122 (No More Sea Etsy Package 1229 V1): No More Sea (The Root, no-more-sea) joins pulpit-vocabulary and restored-creation. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): pulpit-vocabulary 44 -> 45; restored-creation 16 -> 17.
 // V121 (The Bow and the Perfect Light Etsy Package 1229 V1): The Bow and the Perfect Light (Buried in Plain Sight, the-bow-and-the-perfect-light) joins cosmology-north and light-and-lamp. Anchors nothing. No clusters added, no anchors moved.
@@ -385,7 +387,7 @@ export const CLUSTERS = {
     blurb:
       "Helel became Lucifer. Kappōret became a mercy seat. Qesheth became a rainbow. Har Mo'ed became Megiddo. What the English buried, and what it cost.",
     anchor: "the-lucifer-deception",
-    expected: 60,
+    expected: 61,
   },
 
   "kingdom-now": {
@@ -441,7 +443,7 @@ export const CLUSTERS = {
     blurb:
       "Words the pulpit softened, sweetened, or reinvented outright — and what the Hebrew and Greek actually say.",
     anchor: "the-whole-counsel",
-    expected: 45,
+    expected: 46,
   },
 
   "goel-kopher": {
