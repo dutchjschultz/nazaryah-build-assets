@@ -1,4 +1,6 @@
-// associations 1231 V123.js
+// associations 1231 V124.js
+// V124 (Four Beasts Etsy Package 1231 V1): Four Beasts, One Body (Buried in Plain Sight, four-beasts-one-body) joins foreign-fire and the-moedim. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): foreign-fire 39 -> 40; the-moedim 23 -> 24.
 // V123 (The Scarlet Line Etsy Package 1231 V1): The Scarlet Line (The Root, the-scarlet-line) joins lost-in-translation and pulpit-vocabulary. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): lost-in-translation 60 -> 61; pulpit-vocabulary 45 -> 46.
 // V122 (No More Sea Etsy Package 1229 V1): No More Sea (The Root, no-more-sea) joins pulpit-vocabulary and restored-creation. Anchors nothing. No clusters added, no anchors moved.
@@ -483,7 +485,7 @@ export const CLUSTERS = {
     blurb:
       "Yahuah's moedim as He set them — the days, the timing, and what was kept on each.",
     anchor: "seven-feasts-in-exodus",
-    expected: 23,
+    expected: 24,
   },
 
   "restored-creation": {
@@ -507,7 +509,7 @@ export const CLUSTERS = {
     blurb:
       "Borrowed worship, borrowed names, borrowed fire — traced back to where it was struck.",
     anchor: "esther-ishtar-marduk",
-    expected: 39,
+    expected: 40,
   },
 
   "trinity-examined": {
