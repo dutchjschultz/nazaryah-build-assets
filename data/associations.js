@@ -1,4 +1,6 @@
-// associations 1231 V124.js
+// associations 0101 V125.js
+// V125 (It Is Not the New Year Etsy Package 0101 V1): It Is Not the New Year (The Law & The Feasts, it-is-not-the-new-year) joins the-moedim, foreign-fire, and lost-in-translation. Anchors nothing. No clusters added, no anchors moved.
+// Counts (expected moved in CLUSTERS): the-moedim 24 -> 25; foreign-fire 40 -> 41; lost-in-translation 61 -> 62.
 // V124 (Four Beasts Etsy Package 1231 V1): Four Beasts, One Body (Buried in Plain Sight, four-beasts-one-body) joins foreign-fire and the-moedim. Anchors nothing. No clusters added, no anchors moved.
 // Counts (expected moved in CLUSTERS): foreign-fire 39 -> 40; the-moedim 23 -> 24.
 // V123 (The Scarlet Line Etsy Package 1231 V1): The Scarlet Line (The Root, the-scarlet-line) joins lost-in-translation and pulpit-vocabulary. Anchors nothing. No clusters added, no anchors moved.
@@ -389,7 +391,7 @@ export const CLUSTERS = {
     blurb:
       "Helel became Lucifer. Kappōret became a mercy seat. Qesheth became a rainbow. Har Mo'ed became Megiddo. What the English buried, and what it cost.",
     anchor: "the-lucifer-deception",
-    expected: 61,
+    expected: 62,
   },
 
   "kingdom-now": {
@@ -485,7 +487,7 @@ export const CLUSTERS = {
     blurb:
       "Yahuah's moedim as He set them — the days, the timing, and what was kept on each.",
     anchor: "seven-feasts-in-exodus",
-    expected: 24,
+    expected: 25,
   },
 
   "restored-creation": {
@@ -509,7 +511,7 @@ export const CLUSTERS = {
     blurb:
       "Borrowed worship, borrowed names, borrowed fire — traced back to where it was struck.",
     anchor: "esther-ishtar-marduk",
-    expected: 40,
+    expected: 41,
   },
 
   "trinity-examined": {
